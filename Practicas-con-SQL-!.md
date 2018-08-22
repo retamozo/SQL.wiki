@@ -1,0 +1,1 @@
+Aca pueden compartir lo que hacemos en clase, por si uno se atrasa, estaría bueno compartan sus resoluciones comentadas para que todos podamos entenderlas 💯 
